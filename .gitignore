@@ -4,6 +4,9 @@ __pycache__/
 .venv/
 venv/
 _hf_model_stage/
+staging/
+artifacts/
+.ipynb_checkpoints/
 *.pt
 *.pth
 *.onnx
