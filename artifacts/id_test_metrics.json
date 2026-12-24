@@ -1,0 +1,12 @@
+{
+  "acc": 0.7007299065589905,
+  "macro_f1": 0.5846158862113953,
+  "model_id": "mobilenetv4_conv_medium.e500_r256_in1k",
+  "dataset_id": "muhammadsalmanalfaridzi/Batik-Indonesia",
+  "counts": {
+    "train": 1987,
+    "val": 235,
+    "test": 274
+  },
+  "best_val_macro_f1": 0.6520946025848389
+}

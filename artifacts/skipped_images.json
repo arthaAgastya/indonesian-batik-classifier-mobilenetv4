@@ -1,0 +1,14 @@
+[
+  {
+    "idx": 497,
+    "label": "13",
+    "path": "/home/hpc/dosen01/.cache/huggingface/hub/datasets--muhammadsalmanalfaridzi--Batik-Indonesia/snapshots/77e2325440204f541585a0e3ccae64998b87d2ba/Jawa_Barat_Megamendung/Jawa_Barat_Megamendung103.jpg",
+    "reason": "UnidentifiedImageError:cannot identify image file '/home/hpc/dosen01/.cache/huggingface/hub/datasets--muhammadsalmanalfaridzi--Batik-Indonesia/snapshots/77e2325440204f541585a0e3ccae64998b87d2ba/Jawa_Barat_Megamendung/Jawa_Barat_Megamendung103.jpg'"
+  },
+  {
+    "idx": 1557,
+    "label": "23",
+    "path": "/home/hpc/dosen01/.cache/huggingface/hub/datasets--muhammadsalmanalfaridzi--Batik-Indonesia/snapshots/77e2325440204f541585a0e3ccae64998b87d2ba/Papua_Cendrawasih/Papua_Cendrawasih58.jpg",
+    "reason": "UnidentifiedImageError:cannot identify image file '/home/hpc/dosen01/.cache/huggingface/hub/datasets--muhammadsalmanalfaridzi--Batik-Indonesia/snapshots/77e2325440204f541585a0e3ccae64998b87d2ba/Papua_Cendrawasih/Papua_Cendrawasih58.jpg'"
+  }
+]

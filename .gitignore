@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+_hf_model_stage/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+.DS_Store
