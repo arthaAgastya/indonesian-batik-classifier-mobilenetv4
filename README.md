@@ -20,6 +20,8 @@ model:
 metrics:
   - accuracy
   - f1
+Scope: Portfolio / research benchmark only; no commercial warranty or redistribution of third-party raw datasets.
+Source check: Dataset licenses and terms were not independently cleared for commercial packaging.
 ---
 
 # Indonesian Batik Classifier — MobileNetV4 Adaptation
